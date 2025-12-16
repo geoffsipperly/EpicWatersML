@@ -1,0 +1,21 @@
+For Sex
+    set environment (vitenv)
+    run python train_vit_sex.python
+        this generates vit_fish_sex_best.pt
+    run python export_vit_sex_coreml.python
+        this generates  vit_fish_sex.mlpackage
+
+drag vit_fish_sex.mlpackage into Xcode
+
+For Species
+    set environment (vitenv)
+    run python train_vit_species_tiny.python
+        this generates vit_fish_species_tiny_best.pt
+    run export_vit_species_coreml_tiny.python
+
+ For Length
+    set environment (vitenv)
+    run python train_fish_detector.python
+        this generates yolov8n.pt
+    run export_fish_detector_coreml.python
+        this generates best.pt (runs/fish_det/steelhead_fish...)     

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# Virtual envs
+venv/
+env/
+.venv/
+vitenv/
+
+# macOS
+.DS_Store
+
+#test data
+data/
+runs/
+.jpeg
+.jpg 
+.png
+
+vit_species_finetuned/
+
+#output
+.mlpackage
+.pt
