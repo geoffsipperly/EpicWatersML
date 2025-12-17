@@ -1,5 +1,5 @@
 For Sex
-    set environment (vitenv)
+    set environment (vitenv) source vitenv/bin/activate
     run python train_vit_sex.python
         this generates vit_fish_sex_best.pt
     run python export_vit_sex_coreml.python
@@ -19,3 +19,8 @@ For Species
         this generates yolov8n.pt
     run export_fish_detector_coreml.python
         this generates best.pt (runs/fish_det/steelhead_fish...)     
+
+ For Length
+    source vitenv/bin/activate
+    python train_fish_detector.py
+    python export_fish_detector_coreml.py

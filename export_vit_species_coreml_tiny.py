@@ -5,7 +5,19 @@ import coremltools as ct
 # IMPORTANT: set this to match the printed classes from training
 # Example: if train script printed ['steelhead_holding', 'steelhead_traveler'],
 # then put exactly that here:
-CLASSES = ["steelhead_holding", "steelhead_traveler"]
+#CLASSES = ["steelhead_holding", "steelhead_traveler"]
+
+CLASSES = [
+    "articchar_holding",
+    "articchar_traveler",
+    "brook_holding",
+    "grayling",
+    "rainbow_holding",
+    "rainbow_lake",
+    "rainbow_traveler",
+    "steelhead_holding",
+    "steelhead_traveler",
+]
 
 NUM_CLASSES = len(CLASSES)
 IMG_SIZE = 224

@@ -2,7 +2,7 @@ from ultralytics import YOLO
 
 def main():
     # Path to the best weights from training
-    model = YOLO("runs/fish_det/steelhead_fish/weights/best.pt")
+    model = YOLO("runs/fish_det/steelhead_fish_v3/weights/best.pt")
 
     # Export to CoreML .mlpackage
     model.export(

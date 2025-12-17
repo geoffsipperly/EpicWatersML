@@ -11,7 +11,7 @@ def main():
         imgsz=640,
         batch=16,
         project="runs/fish_det",
-        name="steelhead_fish",
+        name="steelhead_fish_v3",
         verbose=True,
     )
 
